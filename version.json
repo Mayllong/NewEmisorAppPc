@@ -1,6 +1,6 @@
 {
   "version": "1.0.1.0",
   "url_descarga": "https://tudominio.com",
-  "obligatoria": false,
+  "obligatoria": true,
   "novedades": "- Se agregó vúmetro estéreo LED.\n- Soporte para emisoras favoritas.\n- Mejoras en metadatos de canciones."
 }
